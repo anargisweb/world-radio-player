@@ -46,22 +46,31 @@ world-radio-player.html
 
 No installation required.
 
+Keep `world-radio-player.html`, `style.css`, `stations.js`, and `player.js` in the same directory.
+
+## Project Files
+
+- `world-radio-player.html` — page structure
+- `style.css` — all page styles
+- `stations.js` — station names, locations, flags, and stream URLs
+- `player.js` — rendering, search, and playback controls
+
 ## ➕ Adding a Station
 
-Simply add a new object to the `stations` array:
+Simply add a new object to the `stations` array in `stations.js` (separate objects with commas):
 
 ```javascript
 {
-    name: "Kosmos 93.6",
-    country: "Athens, Greece",
-    flag: "🇬🇷",
-    stream: "https://radiostreaming.ert.gr/ert-kosmos"
+    "name": "Kosmos 93.6",
+    "country": "Athens, Greece",
+    "flag": "🇬🇷",
+    "stream": "https://radiostreaming.ert.gr/ert-kosmos"
 }
 ```
 
 ## 📄 License
 
-MIT License.
+Licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
 
 ---
 
